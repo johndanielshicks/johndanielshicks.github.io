@@ -1,7 +1,7 @@
 ---
 title: "Coaching"
 cv: 
-  pdf: "CV_Hicks_coaching_11_5_2026.pdf"
+  pdf: "CV_Hicks_coaching_12_18_2026.pdf"
 ---
 
 ```{css, echo=FALSE}
@@ -287,6 +287,7 @@ placements_data <-
          "Tellier","Olivier","University of Ottawa","Ottawa","Ontario","ON","Ottawa","Ottawa",1,
          "Gustavson","Cullen","Union College","Schenectady","New York","NY","Schenectady","Schenectady County",1,
          "Hrodey","AJ","Ohio Northern University","Ada","Ohio","OH","Hardin","Hardin County",1,
+         "Moore","Gus","Haverford College","Haverford","Pennsylvania","PA","Delaware","Delaware County",1,
         )
 
 
@@ -477,6 +478,7 @@ knitr::include_graphics(gif)
 
 Here is a list of some amazing student-athletes whom I've had the pleasure of coaching that went on to compete at the next level:
 
+- **Gus Moore** (Edgewood-Monona Grove '27) → Haverford College \[*NCAA DIII*\]
 - **AJ Hrodey** (Edgewood-Monona Grove '26) → Ohio Northern University \[*NCAA DIII*\]
 - **Cullen Gustavson** (Madison Knights '25/Madison West '26) → Union College \[*NCAA DIII*\]
 - **Rowe Schumacher** (Madison Knights '25) → Milwaukee School of Engineering \[*NCAA DIII*\]
