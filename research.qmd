@@ -17,7 +17,9 @@ format:
 
 *Corporate Capture Diplomacy: How States use Sovereign Wealth Funds to Exert Influence Abroad*, with Andrew Fairley (UW–Madison). [[Working Paper]](https://www.dropbox.com/scl/fi/vb72zdco6hfj3yb5tdd7f/fairley_hicks_swf.pdf?rlkey=g9if39xdlknpad0ya6bsxy1z5&st=v4ke5rwp&dl=0)
 
-- Awarded MPSA Best Paper in International Relations (2026)
+::: {style="margin-top: -0.9rem;"}
+- Awarded *MPSA Best Paper in International Relations* (2026)
+:::
 
 ## Ongoing Projects
 
