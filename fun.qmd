@@ -1,7 +1,7 @@
 ---
 title: "Coaching"
 cv: 
-  pdf: "CV_Hicks_coaching_12_18_2026.pdf"
+  pdf: "CV_Hicks_coaching_12_19_2026.pdf"
 ---
 
 ```{css, echo=FALSE}
@@ -284,6 +284,7 @@ placements_data <-
         "Benkwitt","Ashton","Delaware Valley University","Doylestown","Pennsylvania","PA","Bucks","Bucks County",1,
         "Thornton","Nasir","Norfolk State University","Norfolk","Virginia","VA","Norfolk","Norfolk city",1,
          "Schumacher","Rowe","Milwaukee School of Engineering","Milwaukee","Wisconsin","WI","Milwaukee","Milwaukee County",1,
+         "Morrissette","Alex","Mount St. Mary's University","Emmitsburg","Maryland","MD","Frederick","Frederick County",1,
          "Tellier","Olivier","University of Ottawa","Ottawa","Ontario","ON","Ottawa","Ottawa",1,
          "Gustavson","Cullen","Union College","Schenectady","New York","NY","Schenectady","Schenectady County",1,
          "Hrodey","AJ","Ohio Northern University","Ada","Ohio","OH","Hardin","Hardin County",1,
@@ -485,6 +486,7 @@ Here is a list of some amazing student-athletes whom I've had the pleasure of co
 - **Ben Morrison Phillips** (Madison Knights '25) → Canisius University \[*NCAA DI*\]
 - **Cameron Lockton** (Madison Knights '25) → Illinois Wesleyan University \[*NCAA DIII*\]
 - **Cristopher Discua** (Westhill HS '25) → Manhattanville University \[*NCAA DIII*\]
+- **Alex Morrissette** (Team QC U17 '24) → Mount St. Mary's University \[*NCAA DI*\]
 - **Olivier Tellier** (Team QC U17 '24) → University of Ottawa \[*CUFLA*\]
 - **Jared Boyd** (Westhill HS '24) → University of Bridgeport \[*NCAA DII*\]
 - **Jeremiah Saint Valiere** (Westhill HS '23) → Dean College \[*NCAA DIII*\]
