@@ -479,8 +479,8 @@ knitr::include_graphics(gif)
 
 Here is a list of some amazing student-athletes whom I've had the pleasure of coaching that went on to compete at the next level:
 
-- **Gus Moore** (Edgewood-Monona Grove '27) → Haverford College \[*NCAA DIII*\]
-- **AJ Hrodey** (Edgewood-Monona Grove '26) → Ohio Northern University \[*NCAA DIII*\]
+- **Gus Moore** (Edgewood–MG Varsity Lacrosse '27) → Haverford College \[*NCAA DIII*\]
+- **AJ Hrodey** (Edgewood–MG Varsity Lacrosse '26) → Ohio Northern University \[*NCAA DIII*\]
 - **Cullen Gustavson** (Madison Knights '25/Madison West '26) → Union College \[*NCAA DIII*\]
 - **Rowe Schumacher** (Madison Knights '25) → Milwaukee School of Engineering \[*NCAA DIII*\]
 - **Ben Morrison Phillips** (Madison Knights '25) → Canisius University \[*NCAA DI*\]
@@ -522,7 +522,7 @@ Here is a list of some amazing student-athletes whom I've had the pleasure of co
 
 I'm off the (coaching) job market!
 
-I'm currently serving as the Defensive Coordinator for the Edgewood–Monona Grove Co-op High School lacrosse team (formerly the Madison Knights) and a U12 coach (Field/Box) for Fluid Lacrosse.
+I'm currently serving as the Defensive Coordinator for Edgewood–MG Varsity Lacrosse (formerly the Madison Knights) and a U12 coach (Field/Box) for Fluid Lacrosse.
 
 Below is a brief CV of my coaching/athletic history. To discuss potential coaching and training opportunities or to just talk ball, feel free to reach out to me at my personal email: **johndanielshicks\[at\]gmail\[dot\]com**
 
